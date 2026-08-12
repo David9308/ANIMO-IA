@@ -1,0 +1,8 @@
+{
+  "name": "Remix Ánimo AI - Evaluación de Estado Anímico",
+  "description": "Evaluación del estado anímico y detección de emociones por inteligencia artificial mediante fotografía.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
